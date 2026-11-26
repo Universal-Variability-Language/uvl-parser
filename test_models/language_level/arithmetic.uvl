@@ -10,3 +10,4 @@ features
 
 constraints
     B.Price + C.Price == 8
+    B.Price % C.Price == 3

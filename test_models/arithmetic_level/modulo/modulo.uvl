@@ -1,0 +1,16 @@
+features
+    A
+        optional
+            B {Price 1}
+            C {Price 4.5}
+
+constraints
+    B.Price % 2 == 1
+    7%2 == 1
+    sum(Price) % 2 == 1.5
+    sum(A, Price) % 4 != 1
+    avg(Price) % 1 < 1
+    C => B.Price % 2 == 1
+    !(B.Price % 2 == 0)
+    (B.Price + C.Price) % 2 == 1.5 | C
+    B.Price % 2 == 1 <=> C.Price % 2 == 0.5

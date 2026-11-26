@@ -1,0 +1,5 @@
+features
+    A {Price 1}
+
+constraints
+    % A.Price == 1

@@ -47,7 +47,7 @@ class UVLParserTest {
     }
 
     static Stream<Path> faultyModels() throws IOException {
-        return Files.list(TEST_MODELS_DIR.resolve("faulty"))
+        return Files.walk(TEST_MODELS_DIR.resolve("faulty"))
                 .filter(p -> p.toString().endsWith(".uvl"))
                 .filter(p -> !SEMANTIC_ERROR_FILES.contains(p.getFileName().toString()));
     }
