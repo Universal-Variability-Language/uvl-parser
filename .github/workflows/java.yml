@@ -3,6 +3,7 @@ name: Build and Deploy Java Parser
 on:
   release:
     types: [published]
+  workflow_dispatch:
     
 jobs:
   build:
