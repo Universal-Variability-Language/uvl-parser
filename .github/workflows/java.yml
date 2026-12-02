@@ -51,12 +51,12 @@ jobs:
     - name: Cache Maven packages
       uses: actions/cache@v4
       with:
-        path: ~/.m2
+        path: ~/.m2/repository
         key: ${{ runner.os }}-m2-${{ hashFiles('**/pom.xml') }}
         restore-keys: ${{ runner.os }}-m2
 
     - name: Deploy Release to Central Portal
-      run: cd java && mvn --settings ../.github/settings.xml clean deploy
+      run: cd java && mvn clean deploy
       env:
         MAVEN_USERNAME: ${{ secrets.SONATYPE_USERNAME }}
         MAVEN_PASSWORD: ${{ secrets.SONATYPE_PASSWORD }}
