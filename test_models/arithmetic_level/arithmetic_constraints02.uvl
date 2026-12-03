@@ -14,6 +14,7 @@ constraints
     B.Price * B.Fun > 20
     E.Fun / B.Price <= 2.00
     F.Price - C.Price == 7.00
+    B.Price % C.Fun == 3
     E.Fun + F.Fun + B.Fun >= 15
     D => (E.Fun + G.Fun) > 12
     C.Fun != 0

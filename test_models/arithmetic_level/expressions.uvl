@@ -10,21 +10,37 @@ constraints
     B.Fun + (C.Fun * B.Price) == 24
     B.Fun + C.Fun / B.Price == 15
     B.Fun + (C.Fun / B.Price) == 15
+    B.Fun + C.Fun % B.Price == 12
+    B.Fun + (C.Fun % B.Price) == 12
     B.Fun - C.Fun + B.Price == 8
     B.Fun - (C.Fun + B.Price) == 4
     B.Fun - C.Fun * B.Price == 0
     B.Fun - (C.Fun * B.Price) == 0
     B.Fun - C.Fun / B.Price == 9
     B.Fun - (C.Fun / B.Price) == 9
+    B.Fun - C.Fun % B.Price == 12
+    B.Fun - (C.Fun % B.Price) == 12
     B.Fun * C.Fun / B.Price == 36
     B.Fun * (C.Fun / B.Price) == 36
     B.Fun * C.Fun - B.Price == 70
     B.Fun * (C.Fun - B.Price) == 48
     B.Fun * C.Fun + B.Price == 74
     B.Fun * (C.Fun + B.Price) == 96
+    B.Fun * C.Fun % B.Price == 0
+    B.Fun * (C.Fun % B.Price) == 0
     B.Fun / C.Fun * B.Price == 4
     B.Fun / (C.Fun * B.Price) == 1
     B.Fun / C.Fun + B.Price == 4
     B.Fun / (C.Fun + B.Price) == 1.5
     B.Fun / C.Fun - B.Price == 0
     B.Fun / (C.Fun - B.Price) == 3
+    B.Fun / C.Fun % B.Price == 0
+    B.Fun / (C.Fun % B.Price) == 0
+    B.Fun % C.Fun + B.Price == 2
+    B.Fun % (C.Fun + B.Price) == 4
+    B.Fun % C.Fun - B.Price == -2
+    B.Fun % (C.Fun - B.Price) == 0
+    B.Fun % C.Fun * B.Price == 0
+    B.Fun % (C.Fun * B.Price) == 0
+    B.Fun % C.Fun / B.Price == 0
+    B.Fun % (C.Fun / B.Price) == 0

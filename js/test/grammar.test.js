@@ -35,7 +35,7 @@ const validFiles = allFiles.filter(f => {
          !JS_LEXER_EDGE_CASES.has(basename);
 });
 
-const allFaultyFiles = glob.sync(`${TEST_MODELS_DIR}/faulty/*.uvl`);
+const allFaultyFiles = glob.sync(`${TEST_MODELS_DIR}/faulty/**/*.uvl`);
 const faultyFiles = allFaultyFiles.filter(f => !SEMANTIC_ERROR_FILES.has(path.basename(f)));
 
 describe('Valid UVL models', () => {

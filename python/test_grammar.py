@@ -32,7 +32,7 @@ def get_valid_files():
 
 def get_faulty_syntax_files():
     """Only return files with syntax errors (not semantic errors)."""
-    all_faulty = glob.glob(os.path.join(TEST_MODELS_DIR, "faulty", "*.uvl"))
+    all_faulty = glob.glob(os.path.join(TEST_MODELS_DIR, "faulty", "**", "*.uvl"), recursive=True)
     return [f for f in all_faulty if os.path.basename(f) not in SEMANTIC_ERROR_FILES]
 
 

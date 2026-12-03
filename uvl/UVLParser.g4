@@ -85,6 +85,7 @@ additiveExpression
 multiplicativeExpression
     : multiplicativeExpression MUL primaryExpression                # MulExpression
     | multiplicativeExpression DIV primaryExpression                # DivExpression
+    | multiplicativeExpression MOD primaryExpression                # ModExpression
     | primaryExpression                                             # PrimaryExpressionExpression   
     ;
 
