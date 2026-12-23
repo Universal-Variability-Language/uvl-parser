@@ -13,11 +13,11 @@ setup(
     author="UVL Team",
     author_email="jagalindo@us.es",
     # To find more licenses or classifiers go to: https://pypi.org/classifiers/
-    license="GNU General Public License v3 (GPLv3)",
+    license="GNU Lesser General Public License v3 (LGPLv3)",
     packages=['.','uvl'],
     classifiers=[
         "Programming Language :: Python :: 3",
-        "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+        "License :: OSI Approved :: GNU Lesser General Public License v3 (LGPLv3)",
         "Operating System :: OS Independent",
     ],
     zip_safe=True,
